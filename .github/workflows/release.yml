@@ -32,7 +32,7 @@ jobs:
           if_true: "develop"
           if_false: "main"
 
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         name: Checking out repository
         with:
           ref: ${{ steps.base-branch.outputs.value }}
